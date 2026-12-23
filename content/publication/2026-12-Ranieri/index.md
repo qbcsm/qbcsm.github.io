@@ -25,7 +25,7 @@ publishDate: 2026-11-11
 publication_types: [article-journal]
 
 # Publication name and optional abbreviated publication name.
-publication: Nat. Commun. 17, 12561 (2026)
+publication: Nat. Commun., 17, 12561 (2026)
 publication_short:
 
 # TODO: this is a paraphrase; replace with the published abstract.
