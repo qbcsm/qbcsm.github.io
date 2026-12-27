@@ -83,4 +83,4 @@ user_groups:
 
 Research Fellow specializing in materials characterisation at large-scale facilities. His research focuses on revealing microscopic structural and dynamical properties using scattering experiments combined with advanced sample environments.
 
-Currently focusing on dynamically disordered materials for energy-related applications.
+Currently focusing on dynamically disordered matter for energy-related applications.
